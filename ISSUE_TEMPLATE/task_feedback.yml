@@ -1,0 +1,31 @@
+name: Feedback zu einer Aufgabe
+description: Schlage eine Verbesserung oder eine neue Aufgabe vor.
+title: "[Feedback] "
+labels: ["feedback", "education"]
+body:
+  - type: dropdown
+    id: level
+    attributes:
+      label: Betroffenes Level
+      options:
+        - Level 1 – IT-Grundlagen
+        - Level 2 – Logik
+        - Level 3 – Programmierung
+        - Level 4 – Netzwerke & Sicherheit
+        - Level 5 – Developer Challenge
+        - Allgemein
+    validations:
+      required: true
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Dein Feedback
+      description: Was funktioniert gut und was sollte geändert werden?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Konkrete Idee
+    validations:
+      required: false
