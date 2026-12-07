@@ -1,0 +1,33 @@
+# Betriebssysteme
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editoren
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporäre Dateien
+*.tmp
+*.bak
+*.log
+.cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+
+# Lokale/private Lehrkraftmaterialien
+teacher-private/
+private-solutions/
+*.答案.md
